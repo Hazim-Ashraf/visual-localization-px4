@@ -1,0 +1,10 @@
+build/
+install/
+log/
+__pycache__/
+.pytest_cache/
+src/px4_msgs/*
+!src/px4_msgs/README.md
+# src/ORB_SLAM3_prebuilt/ is intentionally NOT ignored: it vendors committed
+# binary artifacts (lib/*.so, Vocabulary/ORBvoc.txt) instead of being cloned
+# and built on each machine. See the README's "ORB-SLAM3 library" section.

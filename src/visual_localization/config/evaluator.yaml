@@ -1,0 +1,10 @@
+pose_evaluator:
+  ros__parameters:
+    # Change these once your ORB-SLAM3 wrapper and Gazebo bridge are running.
+    orb_pose_topic: /orb_slam3/pose
+    ground_truth_topic: /model/x500_stereo/pose
+    errors_topic: /visual_localization/errors
+    max_pair_age_sec: 0.05
+    align_on_first_match: true
+    # Example: /tmp/orb_slam3_evaluation.csv
+    csv_path: ''

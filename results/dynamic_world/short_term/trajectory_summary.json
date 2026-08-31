@@ -1,0 +1,45 @@
+{
+  "samples": 3047,
+  "segments": 2,
+  "dropped_short_segment_samples": 0,
+  "duration_sec": 110.517,
+  "duration_formatted": "1m 50.5s",
+  "recording_completed_at": "2026-08-27T00:30:32.321438+03:00",
+  "evaluated_at": "2026-08-27T00:30:38.185010+03:00",
+  "position_rmse_m": 0.43016756858671096,
+  "position_mean_m": 0.3504963687123215,
+  "position_max_m": 1.2864929115090522,
+  "attitude_rmse_deg": 2.5997309508339677,
+  "attitude_mean_deg": 2.414852330371795,
+  "attitude_max_deg": 8.911805040132613,
+  "roll_error": {
+    "rmse_deg": 1.4394693495406021,
+    "mean_deg": 1.2589447659441422,
+    "max_deg": 5.880291870669055
+  },
+  "pitch_error": {
+    "rmse_deg": 1.456110630815139,
+    "mean_deg": 1.2481639881867619,
+    "max_deg": 4.253422103897975
+  },
+  "yaw_error": {
+    "rmse_deg": 1.5993485944233394,
+    "mean_deg": 1.0929532809096953,
+    "max_deg": 8.352927681088318
+  },
+  "keypoint_count": {
+    "mean": 600.937643583853,
+    "max": 876.0,
+    "min": 326.0
+  },
+  "mapped_count": {
+    "mean": 253.76698391860847,
+    "max": 491.0,
+    "min": 0.0
+  },
+  "track_time_ms": {
+    "mean": 33.6271793032491,
+    "max": 79.56493,
+    "min": 19.820191
+  }
+}

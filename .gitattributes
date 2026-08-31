@@ -1,0 +1,2 @@
+src/ORB_SLAM3_prebuilt/lib/*.so filter=lfs diff=lfs merge=lfs -text
+src/ORB_SLAM3_prebuilt/Vocabulary/*.txt filter=lfs diff=lfs merge=lfs -text
